@@ -1,0 +1,13 @@
+{
+  "name": "nshm-amap-native",
+  "version": "0.1.0",
+  "nsh": ">=0.10, <0.11",
+  "exports": {
+    "nshm-amap-native": "src/index.tsx"
+  },
+  "dependencies": {
+    "nshm-amap": {
+      "path": "../.."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "packages": [
+    {
+      "name": "nshm-amap",
+      "version": "0.1.0",
+      "path": "../..",
+      "exports": {
+        "nshm-amap": "src/index.tsx"
+      }
+    },
+    {
+      "name": "nshm-amap-native",
+      "version": "0.1.0",
+      "path": "../../native/nshm-amap-native",
+      "module": "nshm-amap-native/native",
+      "exports": {
+        "nshm-amap-native": "src/index.tsx"
+      },
+      "dependencies": [
+        "nshm-amap"
+      ]
+    }
+  ]
+}

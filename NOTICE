@@ -1,0 +1,5 @@
+nshm-amap is an independent Native Shell module. AMap, 高德地图, AutoNavi, and related names and marks belong to their respective owners. This project is not endorsed by or affiliated with AMap.
+
+The repository does not intentionally include AMap SDK binaries or credentials. scripts/fetch-sdks.sh downloads pinned SDK packages from official AMap/Maven sources and verifies their hashes. Those SDKs are third-party proprietary software; your download, use, and redistribution of them are governed by AMap's own licence, privacy, and commercial terms. Review those terms before distributing an app.
+
+The project's own source code is licensed under the MIT License; see LICENSE. This NOTICE covers only third-party SDK and trademark terms.

@@ -1,0 +1,8 @@
+target/
+examples/*/.nsh/
+examples/*/target/
+native/nshm-amap-native/target/
+native/nshm-amap-native/vendor/ios/*.framework/
+native/nshm-amap-native/android/libs/*.aar
+
+release/

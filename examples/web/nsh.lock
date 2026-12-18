@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "packages": [
+    {
+      "name": "nshm-amap",
+      "version": "0.1.0",
+      "path": "../..",
+      "exports": {
+        "nshm-amap": "src/index.tsx"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "nshm-amap-web-example",
+  "id": "com.example.nshmamapweb",
+  "version": "1.0.0",
+  "build": 1,
+  "capabilities": {
+    "openUrl": true,
+    "webview": {
+      "hosts": [
+        "localhost",
+        "webapi.amap.com",
+        "*.amap.com"
+      ]
+    }
+  },
+  "web": {
+    "host": "./amap-web-host.js",
+    "connect": [
+      "webapi.amap.com",
+      "*.amap.com"
+    ]
+  },
+  "dependencies": {
+    "nshm-amap": {
+      "path": "../.."
+    }
+  }
+}

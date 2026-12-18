@@ -1,0 +1,38 @@
+[package]
+name = "nshm-amap-native"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+keywords = ["nshm"]
+build = "build.rs"
+description = "Native AMap MapView backends for Native Shell"
+readme = "README.md"
+license = "MIT"
+include = ["/src/**/*.rs", "/src/index.tsx", "/build.rs", "/nsh.json", "/ios/**/*", "/scripts/**/*", "/vendor/README.md", "/README.md"]
+
+[dependencies]
+nsh-core = "0.10.0"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+log = "0.4"
+
+[target.'cfg(target_os = "ios")'.dependencies]
+nsh-platform-ios = { version = "0.10.0", default-features = false }
+# nsh-platform-ios 0.10.0 allows nsh-dev ^0.10, and 0.10.1 requires nsh-core
+# 0.10.1, which nsh 0.10.0 refuses. Keep the transitive crate on 0.10.0.
+nsh-dev = "=0.10.0"
+objc2 = "0.6.5"
+objc2-ui-kit = { version = "0.3.2", default-features = false, features = ["UIView"] }
+
+[target.'cfg(target_os = "android")'.dependencies]
+nsh-platform-android = { version = "0.10.0", default-features = false }
+
+[build-dependencies]
+cc = "1"
+
+[package.metadata.nsh.ios]
+linkerArgs = ["-ObjC"]
+
+[package.metadata.nsh.android]
+permissions = ["INTERNET"]
+libraries = ["android/libs/amap-3dmap-11.3.100.aar"]
